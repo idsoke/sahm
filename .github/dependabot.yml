@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # No routine version PRs: each one compiles idx in CI, and the Rust code
+    # is maintained upstream (fzn0x/idx). 0 does not limit security updates.
+    open-pull-requests-limit: 0
     groups:
       cargo-minor:
         update-types: [minor, patch]
