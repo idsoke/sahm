@@ -87,6 +87,9 @@ outage, a 404) keeps its HTTP status and is not called Cloudflare.
 
 ## The mirror
 
+In this repository (Sahm) the workflow is manual only: the web app reads the
+upstream `fzn0x/idx` mirror. The schedule below is upstream's.
+
 `.github/workflows/ownership.yml` runs `scripts/ownership_mirror.py` at 08:17,
 14:17 and 20:17 WIB. idx.co.id blocks cloud networks: GitHub-hosted runners
 get a Cloudflare challenge even with a browser TLS fingerprint, and requests

@@ -32,7 +32,7 @@ watch_dir = ["scripts", "../docs"]
 
 [vars]
 PUBLIC_HOST = "sahm.sahm-web.workers.dev"
-# KSEI register mirror published by .github/workflows/ownership.yml.
+# KSEI register mirror published by the upstream repository (fzn0x/idx).
 OWN_MIRROR_URL = "https://github.com/fzn0x/idx/releases/download/ownership-data"
 OWN_KEEP_RELEASES = "6"
 # D1 free tier: 100k rows written per UTC day; the register takes ~22k per month

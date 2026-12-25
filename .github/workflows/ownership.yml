@@ -17,9 +17,12 @@ name: ownership data
 # missing from the release, and once the newest register is 45 days old, which
 # works as a staleness alarm.
 
+# Sahm: manual only. The Worker reads fzn0x/idx's `ownership-data` release
+# (OWN_MIRROR_URL in web/wrangler.toml), so nothing consumes a mirror built
+# here, and a GitHub-hosted runner cannot reach idx.co.id anyway. Restore a
+# schedule only together with a self-hosted runner and our own OWN_MIRROR_URL.
+
 on:
-  schedule:
-    - cron: "17 1,7,13 * * *" # 08:17, 14:17 and 20:17 WIB
   workflow_dispatch:
     inputs:
       dry_run:
