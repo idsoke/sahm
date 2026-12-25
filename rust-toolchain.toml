@@ -1,3 +1,6 @@
 [toolchain]
-channel = "stable"
+# Pinned so a new Rust release cannot turn CI red by itself. To move it, change
+# this and every dtolnay/rust-toolchain@ in .github/workflows together; the
+# version must exist in flake.lock's rust-overlay (else update the flake inputs).
+channel = "1.99.1"
 components = ["rustfmt", "clippy"]
